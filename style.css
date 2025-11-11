@@ -1,0 +1,173 @@
+*{
+margin: 0;
+padding:0 ;
+box-sizing: border-box;
+
+}
+
+
+
+.container{
+  height: 100vh;
+  max-width: 100vw; 
+  background-color:aliceblue;
+
+  
+}
+.sidebar{
+  height:100%  ;
+  width: 15%; 
+  background-color: brown;
+  display: inline-block;
+  text-align: center;
+  padding-top: 90px;
+  vertical-align: top;
+  position: fixed;
+  
+  
+}
+.sidebar a{
+  text-decoration:none ;
+  display:block;
+  color:white;
+  padding:10px;
+
+}
+  .sidebar a:hover{
+    color:coral
+  }
+
+.content,about{
+    height:100% ;
+    width:69% ;
+    background-color: aliceblue;
+    display: inline-block;
+    padding-top:20% ;
+    overflow: auto;
+    text-align: center;
+    margin-left:20% ;
+  
+}
+.content i{
+  font-size: xx-large;
+ color:grey ;
+ cursor:pointer ;
+
+  
+}
+i:hover{
+
+color: brown;  
+}
+
+
+.content p{
+  text-decoration: underline;
+  
+}
+
+.Experience{
+  padding-top: 90px ;
+  margin:10% ;
+  padding-left:90px ;
+  color:black;
+  font-size:20px;
+}
+.Experience h2{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   text-decoration: underline;
+
+}
+.Experience p{
+  text-decoration: underline;
+}
+
+
+
+.Education{
+  padding-top:10%;
+  color: black;
+  padding-bottom:20% ;
+
+
+
+}
+.Education h1{
+  padding-top: 10%;
+}
+.Education h2{
+  font-family:Georgia, 'Times New Roman', Times, serif; 
+  
+}
+.Education p{
+  text-decoration: underline;
+}
+ .Experience .date{
+  display: inline-block;
+  font-size: small;
+  margin-left: 23%;
+}
+
+.Skills{
+  color: black;
+  padding-left:5%;
+  padding-top:10%;
+  
+}
+
+.Skills i{
+ font-size: xx-large; 
+ color: darkgray ;
+ 
+}
+.interests{
+  padding-top: 20%;
+  padding-bottom:19% ;
+}
+
+.Awards{
+  padding-top:20% ;
+  font-size: medium;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: black;
+  padding-left:0%;
+  padding-bottom: 20%; 
+  
+}
+
+
+
+
+
+.profileimg{
+  height: 120px;
+  width: 120px ;
+   border-radius: 50% ;
+  outline:5px solid ;
+  display:inline-block;
+  margin:0% auto ;
+  border: 4px solid white;
+  
+
+
+
+}
+.content h1{
+  font-family:100px ;
+  font-size:50px ;
+color:dark blue ;
+
+
+} 
+
+
+.icons{
+  width: 150px;
+  height:150px;
+  color:grey;
+  border-radius: 50%;
+  
+
+  
+
+}
